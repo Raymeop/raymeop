@@ -2,7 +2,7 @@
 
 # สวัสดีครับ! ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) ผมชื่อ พชรกฤต เพชรช่วย
 
-**เรียกผมสั้นๆ ว่า "Raymi" (เรย์มิ) ก็ได้นะครับ**
+**เรียกผมสั้นๆ ว่า "Raymi" (เรย์มี่) ก็ได้นะครับ**
 
 ![Profile Views](https://komarev.com/ghpvc/?username=raymeop&label=จำนวนผู้เข้าชม&color=0e75b6&style=flat-square)
 
