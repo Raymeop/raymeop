@@ -20,5 +20,5 @@ Hello! you can call me Raymi
 <a href="https://www.twitch.tv/raymexo" target="_blank" rel="noreferrer"><img
 src="https://img.shields.io/twitch/status/raymexo?logo=twitchsx&style=for-the-badge&color=ffffff&labelColor=1c1917&label=TWITCH+STATUS" /></a>
 ### Badges
-<img width="1099" height="1558" alt="unnamed (1)" src="https://github.com/user-attachments/assets/2bbfe822-8363-453d-8f87-8bd587fd1512" height="50%" width="50%"/>
+<img width="1099" height="1558" alt="unnamed (1)" src="https://github.com/user-attachments/assets/2bbfe822-8363-453d-8f87-8bd587fd1512" height="50%" width="50%">
 
